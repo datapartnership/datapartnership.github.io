@@ -25,7 +25,7 @@ Mobility data can help reveal these changes, but interpreting them requires care
 
 
 <figure style="text-align: center;">
-  <img src="leveraging-mobility-data-to-understand-movement-patterns-after-disasters_thumbnail.png" alt="Türkiye earthquakes thumbnail" style="max-width: 100%;">
+  <img src="leveraging-mobility-data-to-understand-movement-patterns-after-disasters_thumbnail.jpg" alt="Türkiye earthquakes thumbnail" style="max-width: 100%;">
 <figcaption style="text-align: center; font-size: 0.9em; color: #555;">Credit: State Department photo by Ron Przysucha / Public Domain
 </figcaption>
 </figure>

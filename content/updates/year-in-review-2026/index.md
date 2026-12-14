@@ -116,3 +116,98 @@ In 2026, we continued this work, which is now known as the Global AI Adoption In
       <tr>
         <td class="category-col">International Organizations</td>
         <td class="tags-col">
+          <span class="org-pill">IMF</span>
+          <span class="org-pill">OECD</span>
+          <span class="org-pill">World Bank Group</span>
+        </td>
+      </tr>
+      <tr>
+        <td class="category-col">Firms (Core Index)</td>
+        <td class="tags-col">
+          <span class="org-pill">Anthropic</span>
+          <span class="org-pill">Google</span>
+          <span class="org-pill">Microsoft</span>
+          <span class="org-pill">OpenAI</span>
+          <span class="org-pill">OpenRouter</span>
+        </td>
+      </tr>
+      <tr>
+        <td class="category-col">Firms (Supplemental Indicators)</td>
+        <td class="tags-col">
+          <span class="org-pill">LinkedIn</span>
+          <span class="org-pill">Meta</span>
+          <span class="org-pill">Ookla</span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+Drawing on eight years of facilitating private sector data sharing, DDP is supporting common measurement methods, data-sharing agreements, and safeguards for privacy and commercially sensitive information.
+
+The planned quarterly indicators will track AI diffusion and how people use AI, by country. LinkedIn, Meta, GitHub, and Ookla will also contribute data on factors that shape adoption, including digital infrastructure and labor markets. Discover more [here](https://datapartnership.org/ai-index-fyi/).
+
+## Sharing research and experience at Development Data Partnership Day
+
+On June 3, we held Development Data Partnership Day 2026 at the World Bank Group headquarters in Washington, D.C., bringing together technology companies, international organizations, and researchers. Discussions focused on how private sector data can help measure AI adoption and track changes in labor markets.
+
+Partners shared project examples, from identifying school connectivity gaps in Guatemala and mapping digital infrastructure in East Africa to examining flood exposure in Asia and the Pacific and informing transportation planning in Bali. Panels explored how LinkedIn data can complement official labor statistics and how AI usage data can support research while protecting privacy. Learn more [here](https://datapartnership.org/updates/partnership_day_recap_2026/).
+
+<figure align="centre">
+    <img src="year-in-review-2026.jpeg" width="100%">
+    <figcaption>
+        <center>Credit: Ian Foulk / World Bank Group</center>
+    </figcaption>
+</figure>
+
+## Our priorities for 2027
+
+In 2027, our main priority is to continue developing the Global AI Adoption Index with our partners. We will also keep working with data and development partners to make private sector data available for research and policy analysis.
+
+Thank you to our partners and the wider data community for your contributions throughout 2026. We look forward to continuing this work together in the year ahead.
+
+## Impact stories from 2026
+
+Explore the stories we published this year, grouped by theme.
+
+### Digital connectivity
+
+- **Mapping connectivity gaps in East Africa:** The African Development Bank combined Ookla® Speedtest data with population and facility locations to examine digital connectivity across 11 countries. Its platform helps identify areas where infrastructure investment may be needed most, with options to compare test-weighted and population-weighted results. [Read more](https://datapartnership.org/updates/mapping-digital-connectivity-gaps-to-guide-infrastructure-investment-in-east-africa/).
+
+- **Comparing options for connecting Jamaica's schools:** The Inter-American Development Bank and the International Telecommunication Union used Ookla data to identify fixed broadband gaps and compare fiber, cellular, and satellite options. Based on conditions before Hurricane Melissa in 2025, the study examined costs, demand, and potential benefits for surrounding communities. [Read more](https://datapartnership.org/updates/cost-effective-solutions-to-close-jamaica-school-connectivity-gap/).
+
+### Disaster risk management
+
+- **Identifying where flood exposure and low wealth overlap:** An ongoing Asian Development Bank project combines detailed wealth estimates with JBA's Global Flood Maps across Asia and the Pacific. The approach identifies communities facing both economic vulnerability and flood exposure, providing evidence to help target services and resilience investments. [Read more](https://datapartnership.org/updates/prosperity-at-risk-flood-exposure-and-wealth-in-asia-and-the-pacific/).
+
+- **Assessing flood-related economic losses in Egypt:** Combining JBA flood maps with building exposure data and economic modeling, the World Bank examined potential flood impacts in Alexandria, Damietta, and Port Said. The analysis showed how losses could spread through supply chains and identified different priorities for coastal protection and stormwater management. [Read more](https://datapartnership.org/updates/mapping-flood-risk-and-economic-impacts-in-egypt-coastal-cities/).
+
+- **Strengthening road design in Costa Rica:** The Inter-American Development Bank combined JBA's Global Flood Maps with project-specific analyses to assess flood exposure along part of National Route 35. The findings helped identify sections requiring greater design attention and informed refinements to hydraulic infrastructure where needed. [Read more](https://datapartnership.org/updates/mapping-flood-hazard-to-strengthen-road-infrastructure-resilience-in-costa-rica/).
+
+### Transport and urban development
+
+- **Understanding urban activity during large public events:** A World Bank analysis used aggregated and anonymized Veraset data to examine activity around Istanbul's 2023 Republic Day celebrations. Changes extended beyond gathering places to transport hubs and service locations, offering evidence that could inform planning for future events. [Read more](https://datapartnership.org/updates/how-mobility-data-can-help-cities-prepare-for-large-public-events/).
+
+- **Testing transport policies in Southeast Asia:** The Asian Development Bank used GrabMaps, Quadrant, and VesselBot data to model traffic and emissions. Applications in Bangkok and Hanoi examined port-related emissions and a proposed motorcycle restriction, helping assess potential benefits and traffic diversion before implementation. [Read more](https://datapartnership.org/updates/helping-southeast-asian-cities-improve-air-quality-with-data/).
+
+- **Modeling urban transport emissions across thousands of cities:** The World Bank incorporated Veraset mobility data into its Passenger Transport Emissions Pathways model, covering nearly 4,000 urban areas in 116 low- and middle-income countries. The model compares how changes in infrastructure, prices, and technology could affect travel and emissions. [Read more](https://datapartnership.org/updates/a-data-driven-model-for-urban-transport-emissions-leveraging-global-mobility-data-in-low-and-middle-income-countries/).
+
+- **Evaluating Bogotá's Vital Neighborhoods strategy:** The World Bank used Mapbox traffic data alongside other sources to assess changes following a neighborhood redesign in San Felipe. The analysis documented lower traffic speeds but mixed road-safety trends, informing recommendations for implementation and further investigation of serious crashes. [Read more](https://datapartnership.org/updates/data-driven-urban-transformation-evaluating-bogota-vital-neighborhoods-strategy/).
+
+- **Estimating how Bogotá's metro could improve access to jobs:** The World Bank incorporated Veraset and Waze data into an analysis of Bogotá's planned Metro Lines 1 and 2. The modeling estimated potential improvements in job accessibility, including benefits beyond neighborhoods immediately adjacent to the lines, to support transport planning. [Read more](https://datapartnership.org/updates/improving-bogota-transportation-system-to-boost-job-accessibility-through-data-driven-insights/).
+
+- **Revealing unintended road-safety effects of curfews:** A World Bank study combined Waze congestion data with crash records to examine Nairobi's COVID-19 curfew. Increased crashes before the curfew offset reductions during restricted hours, demonstrating why policy assessments need to account for changes in travel behavior. [Read more](https://datapartnership.org/updates/revealing-the-unintended-consequences-of-curfews-on-road-safety/).
+
+### Jobs and development
+
+- **Examining the shift toward skills-first labor markets:** The OECD combined LinkedIn data with official statistics and policy analysis to examine how workers present their skills and employers search for talent. The study explored opportunities for more inclusive hiring, alongside risks such as biased assessments and unequal access to digital platforms. [Read more](https://datapartnership.org/updates/using-linkedin-data-to-understand-the-shift-towards-skills-first-labour-markets/).
+
+- **Tracking digital skills in Latin America:** A World Bank study used LinkedIn Skill Genome data to examine digital skills across 19 industries in six Latin American countries between 2017 and 2023. It identified differences across countries and sectors, while recognizing that self-reported profiles do not represent the entire workforce. [Read more](https://datapartnership.org/updates/the-digitalization-transition-in-argentina-brazil-chile-colombia-mexico-and-peru-through-the-lens-of-the-linkedin-skill-genome-data/).
+
+- **Understanding cross-border movements of digital talent:** The World Bank used LinkedIn data to examine international movements of highly skilled workers, identifying countries where outflows substantially exceeded inflows. The analysis offered a partial view of talent mobility to inform skills policies, requiring complementary data for a fuller assessment. [Read more](https://datapartnership.org/updates/cross-border-mobility-of-high-skilled-digital-talent-in-the-age-of-ai/).
+
+- **Identifying barriers to women's career advancement:** IDB Invest analyzed aggregated LinkedIn data to examine women's representation across career stages in Latin America and the Caribbean. The sharp decline between entry-level and managerial roles pointed to a key stage where policies and company initiatives could focus support. [Read more](https://datapartnership.org/updates/fixing-the-broken-rung-how-data-can-help-advance-women-careers-in-latin-america-and-the-caribbean/).
+
+### Crisis response
+
+- **Tracking changing needs in Ukraine through search data:** The World Bank used Google's Research API to monitor searches related to food, health, energy, and other necessities. Combined with surveys and other sources, the experimental analysis helped update understanding of emerging concerns during the conflict, while recognizing that search activity does not represent everyone. [Read more](https://datapartnership.org/updates/how-google-search-data-helped-reveal-critical-needs-ukraine/).

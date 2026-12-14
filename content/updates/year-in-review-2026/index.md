@@ -1,12 +1,9 @@
 +++
-title = " 2026 Highlights: Putting Private Sector Data to Work for Development"
+title = "2026 Highlights: Putting Private Sector Data to Work for Development"
 authors = ["Development Data Partnership Team" ]
 date = 2026-12-14T00:00:00Z
 
 +++
-
-# 2026 Highlights: Putting Private Sector Data to Work for Development
-
 2026 has been a year of shared progress for the Development Data Partnership (DDP). Our data partners have made their data available to help our development partners better understand and tackle development challenges. We are grateful for our partners' continued commitment and for the work we have been able to support together this year. The Partnership has supported more than 100 new project proposals in 2026, each contributing toward our shared Sustainable Development Goals.
 
 We also worked with international organizations and technology companies to continue developing the [Global AI Adoption Index](https://datapartnership.org/ai-index-fyi/), a shared way to measure how AI is used around the world.
@@ -24,11 +21,9 @@ In 2026, we continued this work, which is now known as the Global AI Adoption In
 <figure align="centre">
     <img src="commitments.jpg" alt="[Placeholder: image 1]" width="100%">
     <figcaption>
-        <center>[Caption for image 1]</center>
+        <center>Commitments as of December 2026</center>
     </figcaption>
 </figure>
-
-### Update: December 2026
 
 Drawing on eight years of facilitating private sector data sharing, DDP is supporting common measurement methods, data-sharing agreements, and safeguards for privacy and commercially sensitive information.
 
@@ -41,7 +36,7 @@ On June 3, we held Development Data Partnership Day 2026 at the World Bank Group
 Partners shared project examples, from identifying school connectivity gaps in Guatemala and mapping digital infrastructure in East Africa to examining flood exposure in Asia and the Pacific and informing transportation planning in Bali. Panels explored how LinkedIn data can complement official labor statistics and how AI usage data can support research while protecting privacy. Learn more [here](https://datapartnership.org/updates/partnership_day_recap_2026/).
 
 <figure align="centre">
-    <img src="year-in-review-2026.jpeg" alt="[Placeholder: image 2]" width="100%">
+    <img src="year-in-review-2026.jpeg" width="100%">
     <figcaption>
         <center>Credit: Ian Foulk / World Bank Group</center>
     </figcaption>

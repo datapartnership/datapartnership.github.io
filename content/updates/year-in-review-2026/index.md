@@ -18,12 +18,125 @@ Last year, DDP convened a roundtable of Chief Economists from OpenAI, Anthropic,
 
 In 2026, we continued this work, which is now known as the Global AI Adoption Index. In April 2026, partners gathered for a roundtable during the World Bank Group and IMF Spring Meetings. By September, the first group of companies had confirmed their commitments and signed legal agreements. A further roundtable in December finalized the project's research agenda, drawing on stakeholder consultations.
 
-<figure align="centre">
-    <img src="commitments.jpg" alt="[Placeholder: image 1]" width="100%">
-    <figcaption>
-        <center>Commitments as of December 2026</center>
-    </figcaption>
-</figure>
+<style>
+  .signatories-card {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 780px;
+    margin: 28px auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  }
+  .signatories-header {
+    background-color: #2c8c99;
+    color: #ffffff;
+    padding: 16px 24px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .signatories-subtitle {
+    font-size: 0.85rem;
+    font-weight: 400;
+    opacity: 0.92;
+  }
+  .signatories-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    margin: 0;
+  }
+  .signatories-table tr {
+    border-bottom: 1px solid #edf2f7;
+  }
+  .signatories-table tr:last-child {
+    border-bottom: none;
+  }
+  .signatories-table td {
+    padding: 18px 24px;
+    vertical-align: middle;
+    border: none;
+  }
+  .category-col {
+    width: 35%;
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 0.95rem;
+    background-color: #f8fafc;
+  }
+  .tags-col {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .org-pill {
+    display: inline-block;
+    padding: 5px 12px;
+    background-color: #f1f5f9;
+    color: #334155;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    font-weight: 500;
+  }
+  @media (max-width: 600px) {
+    .signatories-table, .signatories-table tbody, .signatories-table tr, .signatories-table td {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .category-col {
+      padding-bottom: 8px;
+    }
+    .tags-col {
+      padding-top: 8px;
+    }
+  }
+</style>
+
+<div class="signatories-card">
+  <div class="signatories-header">
+    <span>Commitment Signatories</span>
+    <span class="signatories-subtitle">Commitments as of December 2026</span>
+  </div>
+  <table class="signatories-table">
+    <tbody>
+      <tr>
+        <td class="category-col">International Organizations</td>
+        <td class="tags-col">
+          <span class="org-pill">IMF</span>
+          <span class="org-pill">OECD</span>
+          <span class="org-pill">World Bank Group</span>
+        </td>
+      </tr>
+      <tr>
+        <td class="category-col">Firms (Core Index)</td>
+        <td class="tags-col">
+          <span class="org-pill">Anthropic</span>
+          <span class="org-pill">Google</span>
+          <span class="org-pill">Microsoft</span>
+          <span class="org-pill">OpenAI</span>
+          <span class="org-pill">OpenRouter</span>
+        </td>
+      </tr>
+      <tr>
+        <td class="category-col">Firms (Supplemental Indicators)</td>
+        <td class="tags-col">
+          <span class="org-pill">LinkedIn</span>
+          <span class="org-pill">Meta</span>
+          <span class="org-pill">Ookla</span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 Drawing on eight years of facilitating private sector data sharing, DDP is supporting common measurement methods, data-sharing agreements, and safeguards for privacy and commercially sensitive information.
 

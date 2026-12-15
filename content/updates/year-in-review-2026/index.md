@@ -169,7 +169,7 @@ Partners shared project examples, from identifying school connectivity gaps in G
 
 ## Our priorities for 2027
 
-In 2027, our main priority is to continue developing the Global AI Adoption Index with our partners. We will also keep working with data and development partners to make private sector data available for research and policy analysis.
+In 2027, our main priority is to continue developing the Global AI Adoption Index and the Low Resource Language Data Trust with our partners. We will also keep working with data and development partners to make private sector data available for research and policy analysis.
 
 Thank you to our partners and the wider data community for your contributions throughout 2026. We look forward to continuing this work together in the year ahead.
 

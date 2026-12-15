@@ -10,7 +10,7 @@ We also worked with international organizations and technology companies to cont
 
 ## Welcoming new partners
 
-This year, the Partnership welcomed four new data partners: [Anthropic](https://www.anthropic.com/), [OpenAI](https://openai.com/), [OpenRouter](https://openrouter.ai/), [Coursera](https://www.coursera.org/), and [QAIrbon](https://www.qairbon.com/). This expansion increases the range of private sector data available for development projects. Together, these organizations provide datasets that offer valuable insights into global AI adoption, skills demand trends, and satellite data for monitoring industries.
+This year, the Partnership welcomed five new data partners: [Anthropic](https://www.anthropic.com/), [OpenAI](https://openai.com/), [OpenRouter](https://openrouter.ai/), [Coursera](https://www.coursera.org/), and [QAIrbon](https://www.qairbon.com/). This expansion increases the range of private sector data available for development projects. Together, these organizations provide datasets that offer valuable insights into global AI adoption, skills demand trends, and satellite data for monitoring industries.
 
 ## Building a shared measure of AI adoption
 
@@ -150,6 +150,10 @@ Drawing on eight years of facilitating private sector data sharing, DDP is suppo
 
 The planned quarterly indicators will track AI diffusion and how people use AI, by country. LinkedIn, Meta, GitHub, and Ookla will also contribute data on factors that shape adoption, including digital infrastructure and labor markets. Discover more [here](https://datapartnership.org/ai-index-fyi/).
 
+## Low Resource Language Data Trust
+
+This year, the Malawi Language Data Trust pilot assembled licensed Chichewa audio, text, and video, including approximately 13,000 hours of audio for non-commercial research. It established 17 content-provider agreements and opened a catalog for researchers to apply for access, alongside a toolkit others can use to develop language data trusts. The team also worked with government, universities, and research networks on governance, data processing, and local AI skills. Next, the work will focus on a locally implemented trust that can return value to Malawi’s content creators.
+
 ## Sharing research and experience at Development Data Partnership Day
 
 On June 3, we held Development Data Partnership Day 2026 at the World Bank Group headquarters in Washington, D.C., bringing together technology companies, international organizations, and researchers. Discussions focused on how private sector data can help measure AI adoption and track changes in labor markets.
@@ -219,4 +223,4 @@ Explore the stories we published this year, grouped by theme.
 
 ### Crisis response
 
-- **Tracking changing needs in Ukraine through search data:** The World Bank used Google's Research API to monitor searches related to food, health, energy, and other necessities. Combined with surveys and other sources, the experimental analysis helped update understanding of emerging concerns during the conflict, while recognizing that search activity does not represent everyone. [Read more](https://datapartnership.org/updates/how-google-search-data-helped-reveal-critical-needs-ukraine/).
+- **Tracking changing needs in Ukraine through search data:** The World Bank used Google’s Research API to monitor searches related to food, health, energy, and other necessities. Combined with surveys and other sources, the experimental analysis helped update understanding of emerging concerns during the conflict, while recognizing that search activity does not represent everyone. [Read more](https://datapartnership.org/updates/how-google-search-data-helped-reveal-critical-needs-ukraine/).

@@ -10,7 +10,7 @@ We also worked with international organizations and technology companies to cont
 
 ## Welcoming new partners
 
-This year, the Partnership welcomed four new data partners: [Anthropic](https://www.anthropic.com/), [OpenAI](https://openai.com/), [Coursera](https://www.coursera.org/), and [QAIrbon](https://www.qairbon.com/). This expansion increases the range of private sector data available for development projects. Together, these organizations provide datasets that offer valuable insights into global AI adoption, skills demand trends, and satellite data for monitoring industries.
+This year, the Partnership welcomed four new data partners: [Anthropic](https://www.anthropic.com/), [OpenAI](https://openai.com/), [OpenRouter](https://openrouter.ai/), [Coursera](https://www.coursera.org/), and [QAIrbon](https://www.qairbon.com/). This expansion increases the range of private sector data available for development projects. Together, these organizations provide datasets that offer valuable insights into global AI adoption, skills demand trends, and satellite data for monitoring industries.
 
 ## Building a shared measure of AI adoption
 

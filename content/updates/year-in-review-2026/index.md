@@ -176,6 +176,8 @@ Explore the stories we published this year, grouped by theme.
 
 - **Comparing options for connecting Jamaica's schools:** The Inter-American Development Bank and the International Telecommunication Union used Ookla data to identify fixed broadband gaps and compare fiber, cellular, and satellite options. Based on conditions before Hurricane Melissa in 2025, the study examined costs, demand, and potential benefits for surrounding communities. [Read more](https://datapartnership.org/updates/cost-effective-solutions-to-close-jamaica-school-connectivity-gap/).
 
+- **Assessing internet coverage in the Amazon:** A World Bank report used Ookla data to estimate that fixed and mobile broadband coverage extends across just 3.5% of the Amazon biome. The analysis highlighted particularly limited coverage in Indigenous territories and informed recommendations for infrastructure investments to support conservation and sustainable development. [Read more](#).
+
 ### Disaster risk management
 
 - **Identifying where flood exposure and low wealth overlap:** An ongoing Asian Development Bank project combines detailed wealth estimates with JBA's Global Flood Maps across Asia and the Pacific. The approach identifies communities facing both economic vulnerability and flood exposure, providing evidence to help target services and resilience investments. [Read more](https://datapartnership.org/updates/prosperity-at-risk-flood-exposure-and-wealth-in-asia-and-the-pacific/).
@@ -183,6 +185,8 @@ Explore the stories we published this year, grouped by theme.
 - **Assessing flood-related economic losses in Egypt:** Combining JBA flood maps with building exposure data and economic modeling, the World Bank examined potential flood impacts in Alexandria, Damietta, and Port Said. The analysis showed how losses could spread through supply chains and identified different priorities for coastal protection and stormwater management. [Read more](https://datapartnership.org/updates/mapping-flood-risk-and-economic-impacts-in-egypt-coastal-cities/).
 
 - **Strengthening road design in Costa Rica:** The Inter-American Development Bank combined JBA's Global Flood Maps with project-specific analyses to assess flood exposure along part of National Route 35. The findings helped identify sections requiring greater design attention and informed refinements to hydraulic infrastructure where needed. [Read more](https://datapartnership.org/updates/mapping-flood-hazard-to-strengthen-road-infrastructure-resilience-in-costa-rica/).
+
+- **Tracking movement patterns after Türkiye’s earthquakes:** A World Bank project used aggregated and anonymized Veraset data to examine changes in mobility across 11 provinces following the 2023 earthquakes. Increased activity near highways and airports highlighted how mobility data could inform emergency logistics, shelter planning, and resource allocation. [Read more](#).
 
 ### Transport and urban development
 
@@ -207,6 +211,8 @@ Explore the stories we published this year, grouped by theme.
 - **Understanding cross-border movements of digital talent:** The World Bank used LinkedIn data to examine international movements of highly skilled workers, identifying countries where outflows substantially exceeded inflows. The analysis offered a partial view of talent mobility to inform skills policies, requiring complementary data for a fuller assessment. [Read more](https://datapartnership.org/updates/cross-border-mobility-of-high-skilled-digital-talent-in-the-age-of-ai/).
 
 - **Identifying barriers to women's career advancement:** IDB Invest analyzed aggregated LinkedIn data to examine women's representation across career stages in Latin America and the Caribbean. The sharp decline between entry-level and managerial roles pointed to a key stage where policies and company initiatives could focus support. [Read more](https://datapartnership.org/updates/fixing-the-broken-rung-how-data-can-help-advance-women-careers-in-latin-america-and-the-caribbean/).
+
+- **Assessing AI exposure and skills gaps in Luxembourg:** An International Monetary Fund project used LinkedIn data alongside survey findings to examine how AI could affect different occupations. Luxembourg recorded the EU’s largest gap between occupations likely to be disrupted by AI and those likely to benefit, highlighting the need for targeted reskilling. [Read more](#).
 
 ### Crisis response
 

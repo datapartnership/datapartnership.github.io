@@ -176,7 +176,7 @@ Explore the stories we published this year, grouped by theme.
 
 - **Comparing options for connecting Jamaica's schools:** The Inter-American Development Bank and the International Telecommunication Union used Ookla data to identify fixed broadband gaps and compare fiber, cellular, and satellite options. Based on conditions before Hurricane Melissa in 2025, the study examined costs, demand, and potential benefits for surrounding communities. [Read more](https://datapartnership.org/updates/cost-effective-solutions-to-close-jamaica-school-connectivity-gap/).
 
-- **Assessing internet coverage in the Amazon:** A World Bank report used Ookla data to estimate that fixed and mobile broadband coverage extends across just 3.5% of the Amazon biome. The analysis highlighted particularly limited coverage in Indigenous territories and informed recommendations for infrastructure investments to support conservation and sustainable development. [Read more](#).
+- **Assessing internet coverage in the Amazon:** A World Bank report used Ookla data to estimate that fixed and mobile broadband coverage extends across just 3.5% of the Amazon biome. The analysis highlighted particularly limited coverage in Indigenous territories and informed recommendations for infrastructure investments to support conservation and sustainable development. [Read more](https://datapartnership.org/updates/closing-the-digital-connectivity-gap-in-the-amazon/).
 
 ### Disaster risk management
 
@@ -186,7 +186,7 @@ Explore the stories we published this year, grouped by theme.
 
 - **Strengthening road design in Costa Rica:** The Inter-American Development Bank combined JBA's Global Flood Maps with project-specific analyses to assess flood exposure along part of National Route 35. The findings helped identify sections requiring greater design attention and informed refinements to hydraulic infrastructure where needed. [Read more](https://datapartnership.org/updates/mapping-flood-hazard-to-strengthen-road-infrastructure-resilience-in-costa-rica/).
 
-- **Tracking movement patterns after Türkiye’s earthquakes:** A World Bank project used aggregated and anonymized Veraset data to examine changes in mobility across 11 provinces following the 2023 earthquakes. Increased activity near highways and airports highlighted how mobility data could inform emergency logistics, shelter planning, and resource allocation. [Read more](#).
+- **Tracking movement patterns after Türkiye’s earthquakes:** A World Bank project used aggregated and anonymized Veraset data to examine changes in mobility across 11 provinces following the 2023 earthquakes. Increased activity near highways and airports highlighted how mobility data could inform emergency logistics, shelter planning, and resource allocation. [Read more](https://datapartnership.org/updates/leveraging-mobility-data-to-understand-movement-patterns-after-disasters/).
 
 ### Transport and urban development
 
@@ -212,7 +212,7 @@ Explore the stories we published this year, grouped by theme.
 
 - **Identifying barriers to women's career advancement:** IDB Invest analyzed aggregated LinkedIn data to examine women's representation across career stages in Latin America and the Caribbean. The sharp decline between entry-level and managerial roles pointed to a key stage where policies and company initiatives could focus support. [Read more](https://datapartnership.org/updates/fixing-the-broken-rung-how-data-can-help-advance-women-careers-in-latin-america-and-the-caribbean/).
 
-- **Assessing AI exposure and skills gaps in Luxembourg:** An International Monetary Fund project used LinkedIn data alongside survey findings to examine how AI could affect different occupations. Luxembourg recorded the EU’s largest gap between occupations likely to be disrupted by AI and those likely to benefit, highlighting the need for targeted reskilling. [Read more](#).
+- **Assessing AI exposure and skills gaps in Luxembourg:** An International Monetary Fund project used LinkedIn data alongside survey findings to examine how AI could affect different occupations. Luxembourg recorded the EU’s largest gap between occupations likely to be disrupted by AI and those likely to benefit, highlighting the need for targeted reskilling. [Read more](https://datapartnership.org/updates/linkedin-data-to-understand-ai-exposure-and-skills-gaps-in-luxembourg/).
 
 ### Crisis response
 

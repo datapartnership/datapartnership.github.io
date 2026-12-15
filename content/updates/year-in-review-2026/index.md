@@ -19,6 +19,9 @@ Last year, DDP convened a roundtable of Chief Economists from OpenAI, Anthropic,
 In 2026, we continued this work, which is now known as the Global AI Adoption Index. In April 2026, partners gathered for a roundtable during the World Bank Group and IMF Spring Meetings. By September, the first group of companies had confirmed their commitments and signed legal agreements. A further roundtable in December finalized the project's research agenda, drawing on stakeholder consultations.
 
 <style>
+  a:visited {
+    color: inherit;
+  }
   .signatories-card {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     max-width: 650px;

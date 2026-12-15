@@ -31,13 +31,13 @@ We are grateful to our government, university, and media house counterparts in M
 
 Government agencies and media houses hold digitized archives of text and audio. But two things keep that data out of reach:
 
-• **Dozens of separate deals.** A firm or researcher seeking data from many providers has to negotiate content licenses with each one. That is costly, and in smaller economies, the return may not justify the expense.
+•**Dozens of separate deals**. A firm or researcher seeking data from many providers has to negotiate content licenses with each one. That is costly, and in smaller economies, the return may not justify the expense.
 
-• **Unprepared data.** Whoever wants the data must retrieve it—sometimes by hand with hard drives—and then pre-process it before it can be useful for AI. This level of effort may be untenable for most.
+•**Unprepared data**. Whoever wants the data must retrieve it—sometimes by hand with hard drives—and then pre-process it before it can be useful for AI. This level of effort may be untenable for most.
 
 A trust solves both problems and protects the people who own the content:
 
-• **One agreement instead of dozens.** A provider signs once, and the Trust licenses its content to approved users under a single framework.
+• **One agreement instead of dozens**. A provider signs once, and the Trust licenses its content to approved users under a single framework.
 
 • **Data that is ready to use.** The trust retrieves and pre-processes the content, so researchers receive it in a searchable and usable form.
 
@@ -68,6 +68,7 @@ After a June 2026 stakeholder workshop in Lilongwe, the Minister of ICT, Dr. Sha
 
 _In the news:_
 • [World Bank picks Malawi for first local language AI project](https://mwnation.com/world-bank-picks-malawi-for-first-local-language-ai-project/) (Nation)
+
 • [Malawi launches Chichewa AI initiative](https://techafricanews.com/2026/06/24/malawi-launches-chichewa-ai-initiative-to-drive-digital-inclusion-and-innovation/) (TechAfrica News)
 
 
@@ -76,7 +77,9 @@ _In the news:_
 The Chichewa collection holds about 13,000 hours of pre-processed text and audio. Examples include:
 
 • Household survey audio, collected with consent and de-identified, from more than 1,600 households across Malawi, representing different dialects and accents, with 300 hours of transcripts.
+
 • The entire digital news archives of Nation Publications and the Times Group, two of the country's largest media houses.
+
 • The Malawi Institute of Education's Chichewa-language curriculum and textbooks, scanned and processed.
 
 Browse the full library in the [Language Data Trust catalog](https://datapartnership.org/lrl-catalog/).

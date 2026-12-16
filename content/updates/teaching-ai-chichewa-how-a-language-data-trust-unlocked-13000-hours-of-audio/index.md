@@ -3,15 +3,15 @@ title = "Teaching AI Chichewa: how a Language Data Trust unlocked 13,000 hours o
 authors = ["Development Data Partnership Team"]
 categories = ["Case Study"]
 dev_partner = ["World Bank"]
-tags = ["Ai"]
+tags = ["AI"]
 date = 2026-12-15T00:00:00Z
 +++
 
 Mphatso Moyo runs a small business in Malawi. What she wants is practical: information on fertilizer subsidies and on health services. The easiest way to get it would be a free call from her phone, answered in Chichewa. Today, almost no AI can take that call.
 
 <figure style="text-align: center;">
-  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_thumbnail.png" alt="Chichewa thumbnail" style="max-width: 100%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;"><em>Towera Moyo of the World Bank Group team with her aunt, Mphatso Moyo, a Malawian small business owner.</em>
+  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_thumbnail.png" alt="Chichewa thumbnail" style="max-width: 50%;">
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;">Towera Moyo of the World Bank Group team with her aunt, Mphatso Moyo, a Malawian small  business owner. 
 </figcaption>
 </figure>
 
@@ -31,20 +31,15 @@ We are grateful to our government, university, and media house counterparts in M
 
 Government agencies and media houses hold digitized archives of text and audio. But two things keep that data out of reach:
 
-- **Dozens of separate deals**. A firm or researcher seeking data from many providers has to negotiate content licenses with each one. That is costly, and in smaller economies, the return may not justify the expense.
-
-- **Unprepared data**. Whoever wants the data must retrieve it—sometimes by hand with hard drives—and then pre-process it before it can be useful for AI. This level of effort may be untenable for most.
+- **Dozens of separate deals.** A firm or researcher seeking data from many providers has to negotiate content licenses with each one. That is costly, and in smaller economies, the return may not justify the expense.
+- **Unprepared data.** Whoever wants the data must retrieve it—sometimes by hand with hard drives—and then pre-process it before it can be useful for AI. This level of effort may be untenable for most.
 
 A trust solves both problems and protects the people who own the content:
 
-- **One agreement instead of dozens**. A provider signs once, and the Trust licenses its content to approved users under a single framework.
-
-- **Data that is ready to use**. The trust retrieves and pre-processes the content, so researchers receive it in a searchable and usable form.
-
-- **Protected content**. The trust employs protocols to protect copyright, such as chunking and shuffling content, metering access through an API, and other measures. 
-
-- **Fair revenue sharing**. In the national model, revenue is designed to be shared fairly between large and small providers, which lets more diverse voices take part.
-
+- **One agreement instead of dozens.** A provider signs once, and the Trust licenses its content to approved users under a single framework.
+- **Data that is ready to use.** The trust retrieves and pre-processes the content, so researchers receive it in a searchable and usable form.
+- **Protected content.** The trust employs protocols to protect copyright, such as chunking and shuffling content, metering access through an API, and other measures. 
+- **Fair revenue sharing.** In the national model, revenue is designed to be shared fairly between large and small providers, which lets more diverse voices take part.
 
 
 ## The Malawi pilot
@@ -61,18 +56,15 @@ After a June 2026 stakeholder workshop in Lilongwe, the Minister of ICT, Dr. Sha
 
 
 <figure style="text-align: center;">
-  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo1.png" alt="Chichewa photo1" style="max-width: 100%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;"><em>Stakeholder consultation on Trust governance, hosted by the Minister of Defense (acting for the Minister of ICT) and the National Statistical Office Commissioner, with government, civil society, media, academia and international organizations.</em>
+  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo1.png" alt="Chichewa photo1" style="max-width: 75%;">
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;">Stakeholder consultation on Trust governance, hosted by the Minister of Defense (acting for the Minister of ICT) and the National Statistical Office Commissioner, with government, civil society, media, academia and international organizations. 
 </figcaption>
 </figure>
 
 
 _In the news:_
-
-- [World Bank picks Malawi for first local language AI project](https://mwnation.com/world-bank-picks-malawi-for-first-local-language-ai-project/) (Nation)
-
-- [Malawi launches Chichewa AI initiative](https://techafricanews.com/2026/06/24/malawi-launches-chichewa-ai-initiative-to-drive-digital-inclusion-and-innovation/) (TechAfrica News)
-
+- <a href="https://mwnation.com/world-bank-picks-malawi-for-first-local-language-ai-project/" style="color: #d0712a;">World Bank picks Malawi for first local language AI project</a> (Nation)
+- <a href="https://techafricanews.com/2026/06/24/malawi-launches-chichewa-ai-initiative-to-drive-digital-inclusion-and-innovation/" style="color: #d0712a;">Malawi launches Chichewa AI initiative</a> (TechAfrica News)
 
 
 ## What is available
@@ -80,16 +72,14 @@ _In the news:_
 The Chichewa collection holds about 13,000 hours of pre-processed text and audio. Examples include:
 
 - Household survey audio, collected with consent and de-identified, from more than 1,600 households across Malawi, representing different dialects and accents, with 300 hours of transcripts.
-
 - The entire digital news archives of Nation Publications and the Times Group, two of the country's largest media houses.
-
 - The Malawi Institute of Education's Chichewa-language curriculum and textbooks, scanned and processed.
 
 Browse the full library in the [Language Data Trust catalog](https://datapartnership.org/lrl-catalog/).
 
 <figure style="text-align: center;">
-  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo2.png" alt="Chichewa photo2" style="max-width: 100%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;"><em>National Statistical Office (NSO) transcription trainees with lead trainer Ife Adebara and NSO supervisor Isaac Mwale.</em>
+  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo2.png" alt="Chichewa photo2" style="max-width: 75%;">
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;">National Statistical Office (NSO) transcription trainees with lead trainer Ife Adebara and NSO supervisor Isaac Mwale. 
 </figcaption>
 </figure>
 
@@ -108,8 +98,8 @@ We are also working with local universities and research networks, including the
 With no precedent to follow, we learned by doing. Throughout 2027, we’ll be posting step-by-step what we learned, so that others can build their own language data trusts. 
 
 <figure style="text-align: center;">
-  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo3.png" alt="Chichewa photo3" style="max-width: 100%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;"><em>During a training session on data trust infrastructure and data processing, Grace Gausi of the Malawi Research and Education Network demonstrates an application she developed, with a Chichewa language-learning app she built.</em>
+  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo3.png" alt="Chichewa photo3" style="max-width: 75%;">
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;">During a training session on data trust infrastructure and data processing, Grace Gausi of the Malawi Research and Education Network demonstrates an application she developed, with a Chichewa language-learning app she built. 
 </figcaption>
 </figure>
 
@@ -139,10 +129,3 @@ _Photos: DDP Team._
 [^2]: Abdoulaye Diack et al., "WAXAL: A Large-Scale Multilingual African Language Speech Corpus," arXiv:2602.02734 (preprint, submitted February 4, 2026; v4, November 17, 2026), [https://arxiv.org/abs/2602.02734](https://arxiv.org/abs/2602.02734).
 [^3]: Lanfrica Labs, "Understanding the African Next Voices Datasets," Lanfrica Insights, March 6, 2026, [https://lanfrica.com/en/blog/understanding-the-african-next-voices-datasets](https://lanfrica.com/en/blog/understanding-the-african-next-voices-datasets).
 [^4]: Centre for Social Research, University of Malawi (Joseph J. Chunga and Maxton G. Tsoka), "Summary of Results: Afrobarometer Round 10 Survey in Malawi, 2024" (Afrobarometer, 2025), [https://www.afrobarometer.org/wp-content/uploads/2025/03/MLW.AB_.R10.Summary-of-results_Malawi-Afrobarometer-R10-bh-18march25-DI-21Mar25.pdf](https://www.afrobarometer.org/wp-content/uploads/2025/03/MLW.AB_.R10.Summary-of-results_Malawi-Afrobarometer-R10-bh-18march25-DI-21Mar25.pdf).
-
-
-
-
-
-
-

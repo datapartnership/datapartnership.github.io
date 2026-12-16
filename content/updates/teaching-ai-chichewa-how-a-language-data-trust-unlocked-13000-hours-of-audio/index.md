@@ -11,7 +11,7 @@ Mphatso Moyo runs a small business in Malawi. What she wants is practical: infor
 
 <figure style="text-align: center;">
   <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_thumbnail.png" alt="Chichewa thumbnail" style="max-width: 100%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;"> *Towera Moyo of the World Bank Group team with her aunt, Mphatso Moyo, a Malawian small  business owner.* 
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;"><em>Towera Moyo of the World Bank Group team with her aunt, Mphatso Moyo, a Malawian small business owner.</em>
 </figcaption>
 </figure>
 
@@ -31,19 +31,19 @@ We are grateful to our government, university, and media house counterparts in M
 
 Government agencies and media houses hold digitized archives of text and audio. But two things keep that data out of reach:
 
-•**Dozens of separate deals**. A firm or researcher seeking data from many providers has to negotiate content licenses with each one. That is costly, and in smaller economies, the return may not justify the expense.
+- **Dozens of separate deals**. A firm or researcher seeking data from many providers has to negotiate content licenses with each one. That is costly, and in smaller economies, the return may not justify the expense.
 
-•**Unprepared data**. Whoever wants the data must retrieve it—sometimes by hand with hard drives—and then pre-process it before it can be useful for AI. This level of effort may be untenable for most.
+- **Unprepared data**. Whoever wants the data must retrieve it—sometimes by hand with hard drives—and then pre-process it before it can be useful for AI. This level of effort may be untenable for most.
 
 A trust solves both problems and protects the people who own the content:
 
-• **One agreement instead of dozens**. A provider signs once, and the Trust licenses its content to approved users under a single framework.
+- **One agreement instead of dozens**. A provider signs once, and the Trust licenses its content to approved users under a single framework.
 
-• **Data that is ready to use.** The trust retrieves and pre-processes the content, so researchers receive it in a searchable and usable form.
+- **Data that is ready to use**. The trust retrieves and pre-processes the content, so researchers receive it in a searchable and usable form.
 
-• **Protected content.** The trust employs protocols to protect copyright, such as chunking and shuffling content, metering access through an API, and other measures. 
+- **Protected content**. The trust employs protocols to protect copyright, such as chunking and shuffling content, metering access through an API, and other measures. 
 
-• **Fair revenue sharing.** In the national model, revenue is designed to be shared fairly between large and small providers, which lets more diverse voices take part.
+- **Fair revenue sharing**. In the national model, revenue is designed to be shared fairly between large and small providers, which lets more diverse voices take part.
 
 
 ## The Malawi pilot

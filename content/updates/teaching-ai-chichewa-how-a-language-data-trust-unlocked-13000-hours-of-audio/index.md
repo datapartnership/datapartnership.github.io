@@ -61,32 +61,34 @@ After a June 2026 stakeholder workshop in Lilongwe, the Minister of ICT, Dr. Sha
 
 <figure style="text-align: center;">
   <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo1.png" alt="Chichewa photo1" style="max-width: 100%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;">_Stakeholder consultation on Trust governance, hosted by the Minister of Defense (acting for the Minister of ICT) and the National Statistical Office Commissioner, with government, civil society, media, academia and international organizations._ 
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;"><em>Stakeholder consultation on Trust governance, hosted by the Minister of Defense (acting for the Minister of ICT) and the National Statistical Office Commissioner, with government, civil society, media, academia and international organizations.</em>
 </figcaption>
 </figure>
 
 
 _In the news:_
-• [World Bank picks Malawi for first local language AI project](https://mwnation.com/world-bank-picks-malawi-for-first-local-language-ai-project/) (Nation)
 
-• [Malawi launches Chichewa AI initiative](https://techafricanews.com/2026/06/24/malawi-launches-chichewa-ai-initiative-to-drive-digital-inclusion-and-innovation/) (TechAfrica News)
+- [World Bank picks Malawi for first local language AI project](https://mwnation.com/world-bank-picks-malawi-for-first-local-language-ai-project/) (Nation)
+
+- [Malawi launches Chichewa AI initiative](https://techafricanews.com/2026/06/24/malawi-launches-chichewa-ai-initiative-to-drive-digital-inclusion-and-innovation/) (TechAfrica News)
+
 
 
 ## What is available
 
 The Chichewa collection holds about 13,000 hours of pre-processed text and audio. Examples include:
 
-• Household survey audio, collected with consent and de-identified, from more than 1,600 households across Malawi, representing different dialects and accents, with 300 hours of transcripts.
+- Household survey audio, collected with consent and de-identified, from more than 1,600 households across Malawi, representing different dialects and accents, with 300 hours of transcripts.
 
-• The entire digital news archives of Nation Publications and the Times Group, two of the country's largest media houses.
+- The entire digital news archives of Nation Publications and the Times Group, two of the country's largest media houses.
 
-• The Malawi Institute of Education's Chichewa-language curriculum and textbooks, scanned and processed.
+- The Malawi Institute of Education's Chichewa-language curriculum and textbooks, scanned and processed.
 
 Browse the full library in the [Language Data Trust catalog](https://datapartnership.org/lrl-catalog/).
 
 <figure style="text-align: center;">
   <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo2.png" alt="Chichewa photo2" style="max-width: 100%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;">_National Statistical Office (NSO) transcription trainees with lead trainer Ife Adebara and NSO supervisor Isaac Mwale._ 
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;"><em>National Statistical Office (NSO) transcription trainees with lead trainer Ife Adebara and NSO supervisor Isaac Mwale.</em>
 </figcaption>
 </figure>
 
@@ -106,7 +108,7 @@ With no precedent to follow, we learned by doing. Throughout 2027, we’ll be po
 
 <figure style="text-align: center;">
   <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo3.png" alt="Chichewa photo3" style="max-width: 100%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;">_During a training session on data trust infrastructure and data processing, Grace Gausi of the Malawi Research and Education Network demonstrates an application she developed, with a Chichewa language-learning app she built._ 
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;"><em>During a training session on data trust infrastructure and data processing, Grace Gausi of the Malawi Research and Education Network demonstrates an application she developed, with a Chichewa language-learning app she built.</em>
 </figcaption>
 </figure>
 

@@ -3,7 +3,7 @@ title = "Teaching AI Chichewa: how a Language Data Trust unlocked 13,000 hours o
 authors = ["Development Data Partnership Team"]
 categories = ["Case Study"]
 dev_partner = ["World Bank"]
-tags = ["Ai"]
+tags = ["AI"]
 date = 2026-12-15T00:00:00Z
 +++
 

@@ -11,7 +11,7 @@ Mphatso Moyo runs a small business in Malawi. What she wants is practical: infor
 
 <figure style="text-align: center;">
   <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_thumbnail.png" alt="Chichewa thumbnail" style="max-width: 50%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;">_Towera Moyo of the World Bank Group team with her aunt, Mphatso Moyo, a Malawian small  business owner._ 
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;">Towera Moyo of the World Bank Group team with her aunt, Mphatso Moyo, a Malawian small  business owner. 
 </figcaption>
 </figure>
 
@@ -56,8 +56,8 @@ After a June 2026 stakeholder workshop in Lilongwe, the Minister of ICT, Dr. Sha
 
 
 <figure style="text-align: center;">
-  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo1.png" alt="Chichewa photo1" style="max-width: 50%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;">_Stakeholder consultation on Trust governance, hosted by the Minister of Defense (acting for the Minister of ICT) and the National Statistical Office Commissioner, with government, civil society, media, academia and international organizations._ 
+  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo1.png" alt="Chichewa photo1" style="max-width: 75%;">
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;">Stakeholder consultation on Trust governance, hosted by the Minister of Defense (acting for the Minister of ICT) and the National Statistical Office Commissioner, with government, civil society, media, academia and international organizations. 
 </figcaption>
 </figure>
 
@@ -78,8 +78,8 @@ The Chichewa collection holds about 13,000 hours of pre-processed text and audio
 Browse the full library in the [Language Data Trust catalog](https://datapartnership.org/lrl-catalog/).
 
 <figure style="text-align: center;">
-  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo2.png" alt="Chichewa photo2" style="max-width: 50%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;">_National Statistical Office (NSO) transcription trainees with lead trainer Ife Adebara and NSO supervisor Isaac Mwale._ 
+  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo2.png" alt="Chichewa photo2" style="max-width: 75%;">
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;">National Statistical Office (NSO) transcription trainees with lead trainer Ife Adebara and NSO supervisor Isaac Mwale. 
 </figcaption>
 </figure>
 
@@ -98,8 +98,8 @@ We are also working with local universities and research networks, including the
 With no precedent to follow, we learned by doing. Throughout 2027, we’ll be posting step-by-step what we learned, so that others can build their own language data trusts. 
 
 <figure style="text-align: center;">
-  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo3.png" alt="Chichewa photo3" style="max-width: 50%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;">_During a training session on data trust infrastructure and data processing, Grace Gausi of the Malawi Research and Education Network demonstrates an application she developed, with a Chichewa language-learning app she built._ 
+  <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo3.png" alt="Chichewa photo3" style="max-width: 75%;">
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;">During a training session on data trust infrastructure and data processing, Grace Gausi of the Malawi Research and Education Network demonstrates an application she developed, with a Chichewa language-learning app she built. 
 </figcaption>
 </figure>
 

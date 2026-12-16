@@ -63,8 +63,8 @@ After a June 2026 stakeholder workshop in Lilongwe, the Minister of ICT, Dr. Sha
 
 
 _In the news:_
-- <a href="https://mwnation.com/world-bank-picks-malawi-for-first-local-language-ai-project/" style="color: #ff5100;">World Bank picks Malawi for first local language AI project</a> (Nation)
-- <a href="https://techafricanews.com/2026/06/24/malawi-launches-chichewa-ai-initiative-to-drive-digital-inclusion-and-innovation/" style="color: #ff5100;">Malawi launches Chichewa AI initiative</a> (TechAfrica News)
+- <a href="https://mwnation.com/world-bank-picks-malawi-for-first-local-language-ai-project/" style="color: #d0712a;">World Bank picks Malawi for first local language AI project</a> (Nation)
+- <a href="https://techafricanews.com/2026/06/24/malawi-launches-chichewa-ai-initiative-to-drive-digital-inclusion-and-innovation/" style="color: #d0712a;">Malawi launches Chichewa AI initiative</a> (TechAfrica News)
 
 
 ## What is available

@@ -24,7 +24,7 @@ We are trying something different. For many of our beneficiaries’ languages, t
 
 The World Bank Group's [Development Data Partnership](https://datapartnership.org/) program is piloting the Language Data Trust program, with support from the [Gates Foundation](https://www.gatesfoundation.org/). A trust is designed to unlock proprietary digital language content through a standardized legal, technical, and governance framework. It replaces dozens of bilateral negotiations with a single agreement, and, once it moves to commercial terms, is designed to return revenue to local rights holders.
 
-We are grateful to our government, university, and media house counterparts in Malawi, where we are piloting the model. Spoiler alert—the trust has grown the licensed audio available for Chichewa from tens of hours to more than 13,000. That is about 20 times the per-language average of two of Africa's largest speech efforts, WAXAL and African Next Voices.[^2][^3]    
+We are grateful to our government, university, and media house counterparts in Malawi, where we are piloting the model. Spoiler alert—the trust has grown the licensed audio available for Chichewa from tens of hours to more than 13,000. That is about 20 times the per-language average of two of Africa's largest speech efforts, WAXAL and African Next Voices.[^2] [^3]    
 
 
 ## How a Language Data Trust works
@@ -63,8 +63,8 @@ After a June 2026 stakeholder workshop in Lilongwe, the Minister of ICT, Dr. Sha
 
 
 _In the news:_
-- [World Bank picks Malawi for first local language AI project](https://mwnation.com/world-bank-picks-malawi-for-first-local-language-ai-project/) (Nation)
-- [Malawi launches Chichewa AI initiative](https://techafricanews.com/2026/06/24/malawi-launches-chichewa-ai-initiative-to-drive-digital-inclusion-and-innovation/) (TechAfrica News)
+- <a href="https://mwnation.com/world-bank-picks-malawi-for-first-local-language-ai-project/" style="color: #ff5100;">World Bank picks Malawi for first local language AI project</a> (Nation)
+- <a href="https://techafricanews.com/2026/06/24/malawi-launches-chichewa-ai-initiative-to-drive-digital-inclusion-and-innovation/" style="color: #ff5100;">Malawi launches Chichewa AI initiative</a> (TechAfrica News)
 
 
 ## What is available

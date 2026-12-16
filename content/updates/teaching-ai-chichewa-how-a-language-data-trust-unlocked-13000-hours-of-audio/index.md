@@ -77,16 +77,13 @@ _In the news:_
 
 ## What is available
 
-The Chichewa collection holds about pre-processed text and audio (including 350 hours of transcription), tagged with our custom [tagging application](https://datapartnership.org/low-resource-language-library/docs/10-metadata-tagging.html) and [meta-data schema](https://datapartnership.org/lrl-catalog/#metadata). Examples include:
+The Chichewa collection holds about 13,000 hours of pre-processed text and audio. Examples include:
 
-- Household survey audio, collected with consent and de-identified, from more than 1,600 households across Malawi, representing different dialects and accents.
+- Household survey audio, collected with consent and de-identified, from more than 1,600 households across Malawi, representing different dialects and accents, with 300 hours of transcripts.
 
-- The entire digital news archives of Nation Publications and the Times Group, two of the country's largest media houses (~20m tokens)
+- The entire digital news archives of Nation Publications and the Times Group, two of the country's largest media houses.
 
 - The Malawi Institute of Education's Chichewa-language curriculum and textbooks, scanned and processed.
-
-- Radio broadcasts from national and community radio stations, covering a range of topics, including news, social issues, economy, health, agriculture, and education.
-
 
 Browse the full library in the [Language Data Trust catalog](https://datapartnership.org/lrl-catalog/).
 
@@ -112,7 +109,7 @@ With no precedent to follow, we learned by doing. Throughout 2027, we’ll be po
 
 <figure style="text-align: center;">
   <img src="teaching-ai-chichewa-how-a-language-data-trust-unlocked-13000-hours-of-audio_photo3.png" alt="Chichewa photo3" style="max-width: 100%;">
-<figcaption style="text-align: center; font-size: 0.9em; color: #555;"><em>During a training session on data trust infrastructure and data processing, Grace Gausi of the Malawi Research and Education Network demonstrates an application she developed for learning Chichewa and other local languages.</em>
+<figcaption style="text-align: center; font-size: 0.9em; color: #555;"><em>During a training session on data trust infrastructure and data processing, Grace Gausi of the Malawi Research and Education Network demonstrates an application she developed, with a Chichewa language-learning app she built.</em>
 </figcaption>
 </figure>
 

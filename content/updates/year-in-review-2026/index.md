@@ -152,7 +152,7 @@ The planned quarterly indicators will track AI diffusion and how people use AI, 
 
 ## Low Resource Language Data Trust
 
-This year, the Malawi Language Data Trust pilot assembled licensed Chichewa audio, text, and video, including approximately 13,000 hours of audio for non-commercial research. It established 17 content-provider agreements and opened a catalog for researchers to apply for access, alongside a toolkit others can use to develop language data trusts. The team also worked with government, universities, and research networks on governance, data processing, and local AI skills. Next, the work will focus on a locally implemented trust that can return value to Malawi’s content creators.
+This year, the [Malawi Language Data Trust](https://blogs.worldbank.org/en/opendata/teaching-ai-chichewa--how-a-language-data-trust-unlocked-13-000-) pilot assembled licensed Chichewa audio, text, and video, including approximately 13,000 hours of audio for non-commercial research. It established 17 content-provider agreements and opened a catalog for researchers to apply for access, alongside a toolkit others can use to develop language data trusts. The team also worked with government, universities, and research networks on governance, data processing, and local AI skills. Next, the work will focus on a locally implemented trust that can return value to Malawi’s content creators.
 
 ## Sharing research and experience at Development Data Partnership Day
 
@@ -169,7 +169,7 @@ Partners shared project examples, from identifying school connectivity gaps in G
 
 ## Our priorities for 2027
 
-In 2027, our main priority is to continue developing the Global AI Adoption Index and the Low Resource Language Data Trust with our partners. We will also keep working with data and development partners to make private sector data available for research and policy analysis.
+In 2027, our main priority is to continue expanding collaboration between data and development partners to solve international development challenges, as well as further development of our Global AI Adoption Index and Low Resource Language Data Trust programs.
 
 Thank you to our partners and the wider data community for your contributions throughout 2026. We look forward to continuing this work together in the year ahead.
 
